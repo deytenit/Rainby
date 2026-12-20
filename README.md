@@ -30,7 +30,6 @@ Opinionated selection of colors commonly described as making up a rainbow.
 ## Powering
 
 - [Btop](./powering/btop)
-- [Cava](./powering/cava)
 - [Dunst](./powering/dunst)
 - [Ghostty](./powering/ghostty)
 - [GTK](./powering/gtk)
