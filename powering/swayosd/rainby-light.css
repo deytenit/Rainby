@@ -1,0 +1,9 @@
+/* Rainby Light palette for SwayOSD */
+@define-color osd-bg alpha(#F6F6F6, 0.92);
+@define-color osd-border #B0B0B0;
+@define-color osd-fg #262626;
+@define-color osd-muted #5D5D5D;
+@define-color osd-track #D1D1D1;
+@define-color osd-progress #2358ED;
+@define-color osd-progress-end #6043E8;
+@define-color osd-urgent #E24420;

@@ -1,0 +1,55 @@
+/* Rainby Dark for GTK3 (adw-gtk3-dark) & GTK4 (libadwaita) — @ermnvldmr/ui tokens */
+
+/* Primary accent = Cyan (cyan-800 fill / cyan-50 ink / cyan-300 text) */
+@define-color accent_color #81D3E0;
+@define-color accent_bg_color #265464;
+@define-color accent_fg_color #EFFBFC;
+
+/* Semantic states: Red (error/destructive), Green (success), Orange (warning) */
+@define-color destructive_color #FD876C;
+@define-color destructive_bg_color #9D3017;
+@define-color destructive_fg_color #FEF4F2;
+
+@define-color success_color #B6D167;
+@define-color success_bg_color #44551F;
+@define-color success_fg_color #F8FAEB;
+
+@define-color warning_color #FB9B3C;
+@define-color warning_bg_color #9A3B12;
+@define-color warning_fg_color #FFF8ED;
+
+@define-color error_color #FD876C;
+@define-color error_bg_color #9D3017;
+@define-color error_fg_color #FEF4F2;
+
+/* Surfaces: neutral-975 (#141414) canvas, neutral-950 (#262626) containers, neutral-50 (#F6F6F6) ink */
+@define-color window_bg_color #141414;
+@define-color window_fg_color #F6F6F6;
+
+@define-color view_bg_color #262626;
+@define-color view_fg_color #F6F6F6;
+
+@define-color headerbar_bg_color #141414;
+@define-color headerbar_fg_color #F6F6F6;
+@define-color headerbar_border_color alpha(#737373, 0.35);
+@define-color headerbar_backdrop_color #141414;
+@define-color headerbar_shade_color alpha(#141414, 0.36);
+
+@define-color sidebar_bg_color #262626;
+@define-color sidebar_fg_color #F6F6F6;
+@define-color sidebar_backdrop_color #141414;
+@define-color sidebar_shade_color alpha(#141414, 0.25);
+
+@define-color card_bg_color #262626;
+@define-color card_fg_color #F6F6F6;
+@define-color card_shade_color alpha(#141414, 0.36);
+
+@define-color dialog_bg_color #262626;
+@define-color dialog_fg_color #F6F6F6;
+
+@define-color popover_bg_color #262626;
+@define-color popover_fg_color #F6F6F6;
+@define-color popover_shade_color alpha(#141414, 0.36);
+
+@define-color shade_color alpha(#141414, 0.36);
+@define-color scrollbar_outline_color alpha(#737373, 0.35);

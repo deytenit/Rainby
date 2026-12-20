@@ -1,0 +1,40 @@
+[meta]
+version = 1
+name = "Rainby Dark"
+description = "Rainby spectral dark theme for Vicinae"
+variant = "dark"
+inherits = "vicinae-dark"
+
+[colors.core]
+background = "#262626"
+foreground = "#F6F6F6"
+secondary_background = "#3D3D3D"
+border = "#4F4F4F"
+accent = "#5F9EFB"
+accent_foreground = "#262626"
+
+[colors.main_window]
+border = "#4F4F4F"
+footer = { background = "colors.core.secondary_background" }
+
+[colors.settings_window]
+border = "#4F4F4F"
+
+[colors.list.item.hover]
+background = "#3D3D3D"
+foreground = "#F6F6F6"
+
+[colors.list.item.selection]
+background = "#454545"
+foreground = "#F6F6F6"
+secondary_background = "#3D3D3D"
+
+[colors.accents]
+blue = "#5F9EFB"
+cyan = "#45B6CB"
+green = "#B6D167"
+magenta = "#A3A8FE"
+orange = "#FB9B3C"
+purple = "#837FFA"
+red = "#FD876C"
+yellow = "#F9DB16"

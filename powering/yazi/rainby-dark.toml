@@ -1,0 +1,128 @@
+# Rainby Dark theme for Yazi
+
+[mgr]
+cwd = { fg = "#45B6CB", bold = true }
+
+hovered         = { reversed = true }
+preview_hovered = { underline = true }
+
+find_keyword  = { fg = "#F9DB16", bold = true, italic = true, underline = true }
+find_position = { fg = "#837FFA", bg = "reset", bold = true, italic = true }
+
+symlink_target = { fg = "#81D3E0", italic = true }
+
+marker_copied   = { fg = "#B6D167", bg = "#B6D167" }
+marker_cut      = { fg = "#FD876C", bg = "#FD876C" }
+marker_marked   = { fg = "#45B6CB", bg = "#45B6CB" }
+marker_selected = { fg = "#F9DB16", bg = "#F9DB16" }
+
+count_copied   = { fg = "#262626", bg = "#B6D167" }
+count_cut      = { fg = "#262626", bg = "#FD876C" }
+count_selected = { fg = "#262626", bg = "#F9DB16" }
+
+border_symbol = "│"
+border_style  = { fg = "#4F4F4F" }
+
+[tabs]
+active   = { fg = "#262626", bg = "#5F9EFB", bold = true }
+inactive = { fg = "#B0B0B0", bg = "#3D3D3D" }
+
+[mode]
+normal_main = { fg = "#262626", bg = "#5F9EFB", bold = true }
+normal_alt  = { fg = "#5F9EFB", bg = "#3D3D3D" }
+
+select_main = { fg = "#262626", bg = "#837FFA", bold = true }
+select_alt  = { fg = "#837FFA", bg = "#3D3D3D" }
+
+unset_main = { fg = "#262626", bg = "#FD876C", bold = true }
+unset_alt  = { fg = "#FD876C", bg = "#3D3D3D" }
+
+[status]
+overall = { fg = "#F6F6F6", bg = "#262626" }
+
+perm_sep   = { fg = "#888888" }
+perm_type  = { fg = "#5F9EFB" }
+perm_read  = { fg = "#F9DB16" }
+perm_write = { fg = "#FD876C" }
+perm_exec  = { fg = "#B6D167" }
+
+progress_label  = { fg = "#F6F6F6", bold = true }
+progress_normal = { fg = "#5F9EFB", bg = "#3D3D3D" }
+progress_error  = { fg = "#FD876C", bg = "#3D3D3D" }
+
+[input]
+border   = { fg = "#5F9EFB" }
+title    = { fg = "#F6F6F6", bold = true }
+value    = { fg = "#F6F6F6" }
+selected = { reversed = true }
+
+[pick]
+border   = { fg = "#5F9EFB" }
+active   = { fg = "#837FFA", bold = true }
+inactive = { fg = "#F6F6F6" }
+
+[which]
+cols            = 3
+mask            = { bg = "#262626" }
+cand            = { fg = "#45B6CB", bold = true }
+rest            = { fg = "#888888" }
+desc            = { fg = "#F6F6F6" }
+separator       = "  "
+separator_style = { fg = "#5D5D5D" }
+
+[confirm]
+border  = { fg = "#5F9EFB" }
+title   = { fg = "#5F9EFB", bold = true }
+body    = { fg = "#F6F6F6" }
+list    = { fg = "#B0B0B0" }
+btn_yes = { fg = "#262626", bg = "#B6D167", bold = true }
+btn_no  = { fg = "#F6F6F6", bg = "#454545" }
+
+[spot]
+border = { fg = "#5F9EFB" }
+title  = { fg = "#5F9EFB", bold = true }
+tbl_col  = { fg = "#45B6CB" }
+tbl_cell = { fg = "#F6F6F6", bg = "#3D3D3D" }
+
+[notify]
+title_info  = { fg = "#45B6CB", bold = true }
+title_warn  = { fg = "#FB9B3C", bold = true }
+title_error = { fg = "#FD876C", bold = true }
+
+[tasks]
+border  = { fg = "#5F9EFB" }
+title   = { fg = "#F6F6F6", bold = true }
+hovered = { fg = "#A2C9FE", bg = "#454545", bold = true }
+
+[help]
+on      = { fg = "#45B6CB" }
+run     = { fg = "#837FFA" }
+desc    = { fg = "#B0B0B0" }
+hovered = { fg = "#262626", bg = "#5F9EFB", bold = true }
+footer  = { fg = "#262626", bg = "#F6F6F6" }
+
+[filetype]
+rules = [
+    # Media
+    { mime = "image/*", fg = "#F9DB16" },
+    { mime = "{audio,video}/*", fg = "#837FFA" },
+
+    # Archives
+    { mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#FD876C" },
+
+    # Documents
+    { mime = "application/{pdf,doc,rtf,vnd.*}", fg = "#45B6CB" },
+
+    # Special files
+    { url = "*", is = "orphan", fg = "#FEF4F2", bg = "#9D3017" },
+    { url = "*", is = "exec", fg = "#B6D167", bold = true },
+    { url = "*", is = "link", fg = "#81D3E0" },
+    { url = "*", is = "block", fg = "#FB9B3C" },
+    { url = "*", is = "char", fg = "#FB9B3C" },
+    { url = "*", is = "fifo", fg = "#FB9B3C" },
+    { url = "*", is = "sock", fg = "#FB9B3C" },
+
+    # Fallbacks
+    { url = "*/", fg = "#5F9EFB", bold = true },
+    { url = "*", fg = "#F6F6F6" },
+]

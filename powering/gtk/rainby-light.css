@@ -1,0 +1,55 @@
+/* Rainby Light for GTK3 (adw-gtk3) & GTK4 (libadwaita) — @ermnvldmr/ui tokens */
+
+/* Primary accent = Cyan (cyan-200 fill / cyan-950 ink / cyan-700 text) */
+@define-color accent_color #24657A;
+@define-color accent_bg_color #B4E6ED;
+@define-color accent_fg_color #122E3A;
+
+/* Semantic states: Red (error/destructive), Green (success), Orange (warning) */
+@define-color destructive_color #BE3617;
+@define-color destructive_bg_color #FFD2C8;
+@define-color destructive_fg_color #471408;
+
+@define-color success_color #546B20;
+@define-color success_bg_color #DDEBAB;
+@define-color success_fg_color #1E280B;
+
+@define-color warning_color #C24A0C;
+@define-color warning_bg_color #FEDBAA;
+@define-color warning_fg_color #431707;
+
+@define-color error_color #BE3617;
+@define-color error_bg_color #FFD2C8;
+@define-color error_fg_color #471408;
+
+/* Surfaces: neutral-25 (#FAFAFA) canvas, neutral-50 (#F6F6F6) containers, neutral-950 (#262626) ink */
+@define-color window_bg_color #FAFAFA;
+@define-color window_fg_color #262626;
+
+@define-color view_bg_color #F6F6F6;
+@define-color view_fg_color #262626;
+
+@define-color headerbar_bg_color #FAFAFA;
+@define-color headerbar_fg_color #262626;
+@define-color headerbar_border_color alpha(#737373, 0.30);
+@define-color headerbar_backdrop_color #F6F6F6;
+@define-color headerbar_shade_color alpha(#262626, 0.06);
+
+@define-color sidebar_bg_color #F6F6F6;
+@define-color sidebar_fg_color #262626;
+@define-color sidebar_backdrop_color #F6F6F6;
+@define-color sidebar_shade_color alpha(#262626, 0.05);
+
+@define-color card_bg_color #F6F6F6;
+@define-color card_fg_color #262626;
+@define-color card_shade_color alpha(#262626, 0.06);
+
+@define-color dialog_bg_color #FAFAFA;
+@define-color dialog_fg_color #262626;
+
+@define-color popover_bg_color #FAFAFA;
+@define-color popover_fg_color #262626;
+@define-color popover_shade_color alpha(#262626, 0.06);
+
+@define-color shade_color alpha(#262626, 0.07);
+@define-color scrollbar_outline_color alpha(#737373, 0.35);

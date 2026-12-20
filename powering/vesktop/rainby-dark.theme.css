@@ -1,0 +1,100 @@
+/**
+ * @name Rainby Dark
+ * @description Rainby spectral dark theme for Vesktop / Vencord
+ * @author Rainby
+ * @version 1.0.0
+ */
+
+.theme-dark,
+.visual-refresh.theme-dark {
+    /* Rainby Canonical Tokens */
+    --rainby-base: #262626;
+    --rainby-surface0: #3D3D3D;
+    --rainby-surface1: #454545;
+    --rainby-border: #4F4F4F;
+    --rainby-border-strong: #5D5D5D;
+    --rainby-muted: #888888;
+    --rainby-subtext: #B0B0B0;
+    --rainby-text: #F6F6F6;
+
+    --rainby-red: #FD876C;
+    --rainby-orange: #FB9B3C;
+    --rainby-yellow: #F9DB16;
+    --rainby-green: #B6D167;
+    --rainby-cyan: #45B6CB;
+    --rainby-blue: #5F9EFB;
+    --rainby-violet: #837FFA;
+
+    /* Discord Surface Hierarchy */
+    --bg-base-primary: #262626;
+    --bg-base-secondary: #3D3D3D;
+    --bg-base-tertiary: #262626;
+    --background-base-lowest: #262626;
+    --background-base-lower: #262626;
+    --background-base-low: #3D3D3D;
+    --background-primary: #262626;
+    --background-secondary: #3D3D3D;
+    --background-secondary-alt: #3D3D3D;
+    --background-tertiary: #262626;
+    --background-floating: #3D3D3D;
+    --background-surface-high: #3D3D3D;
+    --background-surface-higher: #454545;
+    --background-surface-highest: #4F4F4F;
+    --background-accent: #2358ED;
+    --bg-overlay-app-frame: #262626;
+    --chat-background-default: #262626;
+    --channeltextarea-background: #3D3D3D;
+    --input-background: #3D3D3D;
+    --modal-background: #3D3D3D;
+    --modal-footer-background: #262626;
+
+    /* Interactive States */
+    --background-modifier-hover: #45454580;
+    --background-modifier-active: #454545B3;
+    --background-modifier-selected: #454545;
+    --background-modifier-accent: #4F4F4F;
+
+    /* Borders & Scrollbars */
+    --border-subtle: #4F4F4F;
+    --border-normal: #5D5D5D;
+    --border-strong: #5D5D5D;
+    --scrollbar-thin-thumb: #4F4F4F;
+    --scrollbar-thin-track: transparent;
+    --scrollbar-auto-thumb: #4F4F4F;
+    --scrollbar-auto-track: #262626;
+
+    /* Typography */
+    --text-normal: #F6F6F6;
+    --text-default: #F6F6F6;
+    --text-secondary: #B0B0B0;
+    --text-muted: #888888;
+    --header-primary: #F6F6F6;
+    --header-secondary: #B0B0B0;
+    --interactive-normal: #B0B0B0;
+    --interactive-hover: #F6F6F6;
+    --interactive-active: #F6F6F6;
+    --interactive-muted: #5D5D5D;
+    --channels-default: #B0B0B0;
+    --channel-icon: #888888;
+
+    /* Spectral Brand & Semantic Accents */
+    --brand-360: #A2C9FE;
+    --brand-400: #5F9EFB;
+    --brand-500: #2358ED;
+    --brand-560: #1C44D9;
+    --brand-600: #1D38B0;
+    --bg-brand: #2358ED;
+    --text-brand: #5F9EFB;
+    --text-link: #5F9EFB;
+    --text-positive: #B6D167;
+    --text-warning: #FB9B3C;
+    --text-danger: #FD876C;
+    --status-positive: #B6D167;
+    --status-warning: #F9DB16;
+    --status-danger: #FD876C;
+    --info-positive-foreground: #B6D167;
+    --info-warning-foreground: #FB9B3C;
+    --info-danger-foreground: #FD876C;
+    --mention-foreground: #EFF5FF;
+    --mention-background: #1D38B0;
+}

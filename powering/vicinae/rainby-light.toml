@@ -1,0 +1,40 @@
+[meta]
+version = 1
+name = "Rainby Light"
+description = "Rainby spectral light theme for Vicinae"
+variant = "light"
+inherits = "vicinae-light"
+
+[colors.core]
+background = "#F6F6F6"
+foreground = "#262626"
+secondary_background = "#E7E7E7"
+border = "#B0B0B0"
+accent = "#2358ED"
+accent_foreground = "#F6F6F6"
+
+[colors.main_window]
+border = "#B0B0B0"
+footer = { background = "colors.core.secondary_background" }
+
+[colors.settings_window]
+border = "#B0B0B0"
+
+[colors.list.item.hover]
+background = "#E7E7E7"
+foreground = "#262626"
+
+[colors.list.item.selection]
+background = "#D1D1D1"
+foreground = "#262626"
+secondary_background = "#E7E7E7"
+
+[colors.accents]
+blue = "#2358ED"
+cyan = "#257D95"
+green = "#6E8B25"
+magenta = "#5435CD"
+orange = "#EA630C"
+purple = "#6043E8"
+red = "#E24420"
+yellow = "#CA9704"

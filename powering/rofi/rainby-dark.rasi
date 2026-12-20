@@ -1,0 +1,30 @@
+/* Rainby Dark palette for Rofi (@ermnvldmr/ui design tokens) */
+* {
+    bg:            #141414;
+    bg-alt:        #262626;
+    surface:       #262626;
+    surface-hover: #3D3D3D;
+    border:        #73737359;
+
+    fg:            #F6F6F6;
+    fg-muted:      #B0B0B0;
+
+    /* Primary = Cyan (800 fill + 50 ink, 200 accent) */
+    accent:        #265464;
+    accent-alt:    #B4E6ED;
+    accent-fg:     #EFFBFC;
+
+    red:           #FD876C;
+    orange:        #FB9B3C;
+    yellow:        #F9DB16;
+    green:         #B6D167;
+    cyan:          #45B6CB;
+    blue:          #5F9EFB;
+    violet:        #837FFA;
+
+    /* Error = Red (800/50), Secondary/Active = Green (800/50) */
+    urgent:        #9D3017;
+    urgent-fg:     #FEF4F2;
+    active:        #44551F;
+    active-fg:     #F8FAEB;
+}

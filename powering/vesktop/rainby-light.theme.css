@@ -1,0 +1,100 @@
+/**
+ * @name Rainby Light
+ * @description Rainby spectral light theme for Vesktop / Vencord
+ * @author Rainby
+ * @version 1.0.0
+ */
+
+.theme-light,
+.visual-refresh.theme-light {
+    /* Rainby Canonical Tokens */
+    --rainby-base: #F6F6F6;
+    --rainby-surface0: #E7E7E7;
+    --rainby-surface1: #D1D1D1;
+    --rainby-border: #B0B0B0;
+    --rainby-border-strong: #888888;
+    --rainby-muted: #737373;
+    --rainby-subtext: #5D5D5D;
+    --rainby-text: #262626;
+
+    --rainby-red: #E24420;
+    --rainby-orange: #EA630C;
+    --rainby-yellow: #CA9704;
+    --rainby-green: #6E8B25;
+    --rainby-cyan: #257D95;
+    --rainby-blue: #2358ED;
+    --rainby-violet: #6043E8;
+
+    /* Discord Surface Hierarchy */
+    --bg-base-primary: #F6F6F6;
+    --bg-base-secondary: #E7E7E7;
+    --bg-base-tertiary: #E7E7E7;
+    --background-base-lowest: #E7E7E7;
+    --background-base-lower: #E7E7E7;
+    --background-base-low: #F6F6F6;
+    --background-primary: #F6F6F6;
+    --background-secondary: #E7E7E7;
+    --background-secondary-alt: #D1D1D1;
+    --background-tertiary: #E7E7E7;
+    --background-floating: #F6F6F6;
+    --background-surface-high: #E7E7E7;
+    --background-surface-higher: #D1D1D1;
+    --background-surface-highest: #B0B0B0;
+    --background-accent: #2358ED;
+    --bg-overlay-app-frame: #E7E7E7;
+    --chat-background-default: #F6F6F6;
+    --channeltextarea-background: #E7E7E7;
+    --input-background: #E7E7E7;
+    --modal-background: #F6F6F6;
+    --modal-footer-background: #E7E7E7;
+
+    /* Interactive States */
+    --background-modifier-hover: #D1D1D180;
+    --background-modifier-active: #D1D1D1B3;
+    --background-modifier-selected: #D1D1D1;
+    --background-modifier-accent: #B0B0B0;
+
+    /* Borders & Scrollbars */
+    --border-subtle: #B0B0B0;
+    --border-normal: #888888;
+    --border-strong: #888888;
+    --scrollbar-thin-thumb: #B0B0B0;
+    --scrollbar-thin-track: transparent;
+    --scrollbar-auto-thumb: #B0B0B0;
+    --scrollbar-auto-track: #E7E7E7;
+
+    /* Typography */
+    --text-normal: #262626;
+    --text-default: #262626;
+    --text-secondary: #5D5D5D;
+    --text-muted: #737373;
+    --header-primary: #262626;
+    --header-secondary: #5D5D5D;
+    --interactive-normal: #5D5D5D;
+    --interactive-hover: #262626;
+    --interactive-active: #262626;
+    --interactive-muted: #888888;
+    --channels-default: #5D5D5D;
+    --channel-icon: #737373;
+
+    /* Spectral Brand & Semantic Accents */
+    --brand-360: #3A79F7;
+    --brand-400: #2358ED;
+    --brand-500: #2358ED;
+    --brand-560: #1C44D9;
+    --brand-600: #1D38B0;
+    --bg-brand: #2358ED;
+    --text-brand: #2358ED;
+    --text-link: #2358ED;
+    --text-positive: #546B20;
+    --text-warning: #C24A0C;
+    --text-danger: #BE3617;
+    --status-positive: #6E8B25;
+    --status-warning: #CA9704;
+    --status-danger: #E24420;
+    --info-positive-foreground: #546B20;
+    --info-warning-foreground: #C24A0C;
+    --info-danger-foreground: #BE3617;
+    --mention-foreground: #172254;
+    --mention-background: #BFD8FE;
+}

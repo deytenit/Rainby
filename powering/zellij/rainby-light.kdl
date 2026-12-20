@@ -22,14 +22,14 @@ themes {
       emphasis_0 "#e24420"
       emphasis_1 "#257d95"
       emphasis_2 "#6043e8"
-      emphasis_3 "#1e66f5"
+      emphasis_3 "#2358ed"
     }
     ribbon_unselected {
       base "#f6f6f6"
       background "#454545"
       emphasis_0 "#6043e8"
       emphasis_1 "#454545"
-      emphasis_2 "#1e66f5"
+      emphasis_2 "#2358ed"
       emphasis_3 "#6043e8"
     }
     table_title {
@@ -94,7 +94,7 @@ themes {
       emphasis_0 "#2358ed"
       emphasis_1 "#f6f6f6"
       emphasis_2 "#6043e8"
-      emphasis_3 "#1e66f5"
+      emphasis_3 "#2358ed"
     }
     exit_code_error {
       base "#e24420"
@@ -106,7 +106,7 @@ themes {
     }
     multiplayer_user_colors {
       player_1 "#6043e8"
-      player_2 "#1e66f5"
+      player_2 "#2358ed"
       player_3 0
       player_4 "#ca9704"
       player_5 "#2358ed"

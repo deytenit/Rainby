@@ -29,7 +29,22 @@ Opinionated selection of colors commonly described as making up a rainbow.
 
 ## Powering
 
+- [Btop](./powering/btop)
+- [Cava](./powering/cava)
+- [Dunst](./powering/dunst)
+- [Ghostty](./powering/ghostty)
+- [GTK](./powering/gtk)
+- [Hyprland](./powering/hyprland)
 - [Osu!](./powering/osu!)
+- [Qt6ct](./powering/qt6ct)
+- [Rofi](./powering/rofi)
+- [SwayNC](./powering/swaync)
+- [SwayOSD](./powering/swayosd)
+- [Vesktop](./powering/vesktop)
+- [Vicinae](./powering/vicinae)
+- [Waybar](./powering/waybar)
+- [Yazi](./powering/yazi)
+- [Zellij](./powering/zellij)
 
 ## Postface
 

@@ -16,3 +16,20 @@
 
 @define-color text #262626;
 @define-color base #F6F6F6;
+
+@define-color surface0 #E7E7E7;
+@define-color surface1 #D1D1D1;
+@define-color border #B0B0B0;
+@define-color subtext #5D5D5D;
+@define-color muted #737373;
+
+@define-color red #E24420;
+@define-color orange #EA630C;
+@define-color yellow #CA9704;
+@define-color green #6E8B25;
+@define-color cyan #257D95;
+@define-color blue #2358ED;
+@define-color violet #6043E8;
+
+@define-color accent #2358ED;
+@define-color accent-fg #F6F6F6;
