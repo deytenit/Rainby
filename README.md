@@ -37,6 +37,7 @@ Opinionated selection of colors commonly described as making up a rainbow.
 - [Osu!](./powering/osu!)
 - [Qt6ct](./powering/qt6ct)
 - [Rofi](./powering/rofi)
+- [Daiku](./powering/daiku)
 - [SwayNC](./powering/swaync)
 - [SwayOSD](./powering/swayosd)
 - [Vesktop](./powering/vesktop)
