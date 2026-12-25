@@ -1,0 +1,33 @@
+Rainby for Neovim
+=================
+
+This Neovim colorscheme combines:
+
+1. Highlight-group definitions, plugin integrations, theme application, and
+   configuration scaffolding derived from tokyonight.nvim:
+
+     tokyonight.nvim
+     Copyright (c) Folke Lemaitre
+     https://github.com/folke/tokyonight.nvim
+     Licensed under the Apache License, Version 2.0 (see LICENSE-APACHE-2.0).
+
+   Summary of modifications from tokyonight.nvim:
+   - Renamed modules, colorscheme entrypoints, cache keys, and lualine themes
+     from `tokyonight` to `rainby` (`rainby`, `rainby-dark`, `rainby-light`).
+   - Replaced all color palettes (`moon`, `storm`, `night`, `day`) with Rainby
+     dark and light palettes built strictly from Rainby's 88 defined shades.
+   - Replaced runtime RGB/HSLuv color synthesis (`blend`, `brighten`, `invert`)
+     with family-aware OKLab snapping onto Rainby's defined palette shades so
+     no off-palette hex colors are emitted.
+   - Set `LspInlayHint` background to `NONE`, organized dark-mode syntax
+     tokens across all 7 Rainby hues by OKLab saturation-by-importance,
+     shifted light-mode syntax roles into a warm paper-native Rainby
+     palette, and added `lua/rainby/groups/todo-comments.lua` and
+     `lua/rainby/groups/rainbow-delimiters.lua`.
+
+2. The Rainby color palette (`lua/rainby/palette.lua` and all hex shade values):
+
+     Rainby
+     Copyright (c) 2024-present Vladimir Eremin
+     Licensed under the Creative Commons Attribution 4.0 International License
+     (CC-BY-4.0, see ../../LICENSE).

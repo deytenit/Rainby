@@ -34,6 +34,7 @@ Opinionated selection of colors commonly described as making up a rainbow.
 - [Ghostty](./powering/ghostty)
 - [GTK](./powering/gtk)
 - [Hyprland](./powering/hyprland)
+- [Neovim](./powering/nvim)
 - [Osu!](./powering/osu!)
 - [Qt6ct](./powering/qt6ct)
 - [Rofi](./powering/rofi)
