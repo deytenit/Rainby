@@ -62,7 +62,7 @@ theme[cached_end]="#74D7E6"
 # Mem/Disk available meter (Orange -> Yellow)
 theme[available_start]="#FB9B3C"
 theme[available_mid]="#F2D84D"
-theme[available_end]="#F4E47A"
+theme[available_end]="#EEE084"
 
 # Mem/Disk used meter (Orange -> Red)
 theme[used_start]="#FB9B3C"

@@ -3,7 +3,7 @@ themes {
     text_unselected {
       base "#f6f6f6"
       background "#262626"
-      emphasis_0 "#f4e47a"
+      emphasis_0 "#eee084"
       emphasis_1 "#74d7e6"
       emphasis_2 "#c9de88"
       emphasis_3 "#a6acff"
@@ -11,7 +11,7 @@ themes {
     text_selected {
       base "#f6f6f6"
       background "#4f4f4f"
-      emphasis_0 "#f4e47a"
+      emphasis_0 "#eee084"
       emphasis_1 "#74d7e6"
       emphasis_2 "#c9de88"
       emphasis_3 "#a6acff"
@@ -20,7 +20,7 @@ themes {
       base "#454545"
       background "#c9de88"
       emphasis_0 "#feab94"
-      emphasis_1 "#f4e47a"
+      emphasis_1 "#eee084"
       emphasis_2 "#a6acff"
       emphasis_3 "#96c1ff"
     }
@@ -35,7 +35,7 @@ themes {
     table_title {
       base "#c9de88"
       background 0
-      emphasis_0 "#f4e47a"
+      emphasis_0 "#eee084"
       emphasis_1 "#74d7e6"
       emphasis_2 "#c9de88"
       emphasis_3 "#a6acff"
@@ -43,7 +43,7 @@ themes {
     table_cell_selected {
       base "#f6f6f6"
       background "#4f4f4f"
-      emphasis_0 "#f4e47a"
+      emphasis_0 "#eee084"
       emphasis_1 "#74d7e6"
       emphasis_2 "#c9de88"
       emphasis_3 "#a6acff"
@@ -51,7 +51,7 @@ themes {
     table_cell_unselected {
       base "#f6f6f6"
       background "#454545"
-      emphasis_0 "#f4e47a"
+      emphasis_0 "#eee084"
       emphasis_1 "#74d7e6"
       emphasis_2 "#c9de88"
       emphasis_3 "#a6acff"
@@ -59,7 +59,7 @@ themes {
     list_selected {
       base "#f6f6f6"
       background "#4f4f4f"
-      emphasis_0 "#f4e47a"
+      emphasis_0 "#eee084"
       emphasis_1 "#74d7e6"
       emphasis_2 "#c9de88"
       emphasis_3 "#a6acff"
@@ -67,7 +67,7 @@ themes {
     list_unselected {
       base "#f6f6f6"
       background "#454545"
-      emphasis_0 "#f4e47a"
+      emphasis_0 "#eee084"
       emphasis_1 "#74d7e6"
       emphasis_2 "#c9de88"
       emphasis_3 "#a6acff"
@@ -75,18 +75,18 @@ themes {
     frame_selected {
       base "#c9de88"
       background 0
-      emphasis_0 "#f4e47a"
+      emphasis_0 "#eee084"
       emphasis_1 "#74d7e6"
       emphasis_2 "#a6acff"
       emphasis_3 0
     }
     frame_highlight {
-      base "#f4e47a"
+      base "#eee084"
       background 0
       emphasis_0 "#a6acff"
-      emphasis_1 "#f4e47a"
-      emphasis_2 "#f4e47a"
-      emphasis_3 "#f4e47a"
+      emphasis_1 "#eee084"
+      emphasis_2 "#eee084"
+      emphasis_3 "#eee084"
     }
     exit_code_success {
       base "#c9de88"
