@@ -4,7 +4,7 @@
 
 local M = {}
 
-M.version = "1.0.0"
+M.version = "1.0.1"
 
 ---@class rainby.Config
 ---@field on_colors fun(colors: rainby.ColorScheme)
