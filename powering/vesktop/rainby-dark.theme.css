@@ -19,11 +19,11 @@
 
     --rainby-red: #FD876C;
     --rainby-orange: #FB9B3C;
-    --rainby-yellow: #F9DB16;
+    --rainby-yellow: #F2D84D;
     --rainby-green: #B6D167;
-    --rainby-cyan: #45B6CB;
-    --rainby-blue: #5F9EFB;
-    --rainby-violet: #837FFA;
+    --rainby-cyan: #3FC4DC;
+    --rainby-blue: #66A4FF;
+    --rainby-violet: #908DFF;
 
     /* Discord Surface Hierarchy */
     --bg-base-primary: #262626;
@@ -40,7 +40,7 @@
     --background-surface-high: #3D3D3D;
     --background-surface-higher: #454545;
     --background-surface-highest: #4F4F4F;
-    --background-accent: #2358ED;
+    --background-accent: #2F65E8;
     --bg-overlay-app-frame: #262626;
     --chat-background-default: #262626;
     --channeltextarea-background: #3D3D3D;
@@ -78,23 +78,23 @@
     --channel-icon: #888888;
 
     /* Spectral Brand & Semantic Accents */
-    --brand-360: #A2C9FE;
-    --brand-400: #5F9EFB;
-    --brand-500: #2358ED;
-    --brand-560: #1C44D9;
-    --brand-600: #1D38B0;
-    --bg-brand: #2358ED;
-    --text-brand: #5F9EFB;
-    --text-link: #5F9EFB;
+    --brand-360: #96C1FF;
+    --brand-400: #66A4FF;
+    --brand-500: #2F65E8;
+    --brand-560: #284DCD;
+    --brand-600: #233EAC;
+    --bg-brand: #2F65E8;
+    --text-brand: #66A4FF;
+    --text-link: #66A4FF;
     --text-positive: #B6D167;
     --text-warning: #FB9B3C;
     --text-danger: #FD876C;
     --status-positive: #B6D167;
-    --status-warning: #F9DB16;
+    --status-warning: #F2D84D;
     --status-danger: #FD876C;
     --info-positive-foreground: #B6D167;
     --info-warning-foreground: #FB9B3C;
     --info-danger-foreground: #FD876C;
-    --mention-foreground: #EFF5FF;
-    --mention-background: #1D38B0;
+    --mention-foreground: #F0F7FF;
+    --mention-background: #233EAC;
 }

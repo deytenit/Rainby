@@ -4,6 +4,6 @@
 @define-color osd-fg #262626;
 @define-color osd-muted #5D5D5D;
 @define-color osd-track #D1D1D1;
-@define-color osd-progress #2358ED;
-@define-color osd-progress-end #6043E8;
-@define-color osd-urgent #E24420;
+@define-color osd-progress #2F65E8;
+@define-color osd-progress-end #6E56DE;
+@define-color osd-urgent #D84534;

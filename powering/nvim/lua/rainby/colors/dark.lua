@@ -20,11 +20,11 @@ return {
   border_highlight = p.blue[400],
 
   -- Tier 3 & 4 — Lower importance (outer low-chroma / neutral)
-  fg = p.yellow[100], -- #fefdc3 L=0.981 C=0.074 CR=14.45 (variables & HTML text)
+  fg = p.yellow[100], -- #f9f6ca L=0.964 C=0.057 CR=13.74 (variables & HTML text)
   fg_dark = p.neutral[200], -- #d1d1d1 L=0.861 C=0.000 CR=9.91 (UI secondary text)
   operator = p.neutral[300], -- #b0b0b0 L=0.757 C=0.000 CR=6.98 (operators, brackets, delimiters)
   tag_delimiter = p.neutral[400], -- #888888 L=0.627 C=0.000 CR=4.27 (HTML/XML `<`, `>`, `</`, `/>`)
-  keyword_import = p.violet[400], -- #837ffa L=0.659 C=0.178 CR=4.60 (export/import: clearer than comments, quieter than const)
+  keyword_import = p.violet[400], -- #908dff L=0.697 C=0.164 CR=5.36 (export/import: clearer than comments, quieter than const)
   fg_gutter = p.neutral[600],
   dark3 = p.neutral[600], -- #5d5d5d L=0.478 C=0.000 CR=2.30 (LspInlayHint, dimmest)
   dark5 = p.neutral[400],
@@ -32,36 +32,36 @@ return {
   terminal_black = p.neutral[600],
 
   -- Tier 1 — Highest importance (most saturated / ramp center 400–500; keywords in crisp violet.200)
-  purple = p.violet[200], -- #bdc2ff L=0.831 C=0.086 CR=8.88 (const, enum, interface, control keywords)
-  magenta = p.violet[200], -- #bdc2ff L=0.831 C=0.086 CR=8.88 (statements, function keywords)
-  yellow = p.yellow[500], -- #e9c209 L=0.824 C=0.168 CR=8.78 (types, interfaces, classes, enums)
-  blue1 = p.yellow[500], -- #e9c209 L=0.824 C=0.168 CR=8.78 (types)
-  blue = p.blue[400], -- #5f9efb L=0.699 C=0.152 CR=5.60 (constructors, UI accents, TODO)
-  fn = p.blue[300], -- #a2c9fe L=0.827 C=0.086 CR=8.88 (function & method names)
+  purple = p.violet[200], -- #c0c7ff L=0.843 C=0.079 CR=9.26 (const, enum, interface, control keywords)
+  magenta = p.violet[200], -- #c0c7ff L=0.843 C=0.079 CR=9.26 (statements, function keywords)
+  yellow = p.yellow[500], -- #d7b430 L=0.779 C=0.146 CR=7.54 (types, interfaces, classes, enums)
+  blue1 = p.yellow[500], -- #d7b430 L=0.779 C=0.146 CR=7.54 (types)
+  blue = p.blue[400], -- #66a4ff L=0.717 C=0.148 CR=6.00 (constructors, UI accents, TODO)
+  fn = p.blue[300], -- #96c1ff L=0.803 C=0.100 CR=8.19 (function & method names)
   green = p.green[400], -- #b6d167 L=0.818 C=0.136 CR=8.87 (strings)
 
-  -- Tier 2 — Medium importance (softer off-center 300 shades, C = 0.082–0.116)
-  orange = p.orange[300], -- #fdc175 L=0.850 C=0.116 CR=9.41 (constants, numbers, null)
-  red = p.red[300], -- #ffb4a3 L=0.836 C=0.091 CR=8.87 (`new`, `instanceof`, HTML tags, params)
-  blue2 = p.blue[300], -- #a2c9fe L=0.827 C=0.086 CR=8.88 (builtin types italic: Error, number, string)
-  cyan = p.cyan[300], -- #81d3e0 L=0.819 C=0.082 CR=8.88 (properties, fields, HTML attributes)
-  green1 = p.cyan[300], -- #81d3e0 L=0.819 C=0.082 CR=8.88 (properties, fields)
+  -- Tier 2 — Medium importance (softer off-center 300 shades, C = 0.095–0.121)
+  orange = p.orange[300], -- #ffb970 L=0.836 C=0.121 CR=8.95 (constants, numbers, null)
+  red = p.red[300], -- #feab94 L=0.816 C=0.104 CR=8.26 (`new`, `instanceof`, HTML tags, params)
+  blue2 = p.blue[300], -- #96c1ff L=0.803 C=0.100 CR=8.19 (builtin types italic: Error, number, string)
+  cyan = p.cyan[300], -- #74d7e6 L=0.824 C=0.095 CR=9.08 (properties, fields, HTML attributes)
+  green1 = p.cyan[300], -- #74d7e6 L=0.824 C=0.095 CR=9.08 (properties, fields)
 
   -- Auxiliary accents
   blue0 = p.blue[700], -- search / accent fill
   blue5 = p.neutral[300], -- neutral operators & delimiters
   blue6 = p.cyan[200], -- regexes
   blue7 = p.blue[800], -- diff text accent
-  cyan_bright = p.cyan[400], -- #45b6cb (RainbowDelimiterCyan, distinct from cyan.300 attrs)
+  cyan_bright = p.cyan[400], -- #3fc4dc (RainbowDelimiterCyan, distinct from cyan.300 attrs)
   green2 = p.cyan[400],
   teal = p.cyan[400],
   magenta2 = p.red[500], -- jump labels, selection accents
   red1 = p.red[500],
 
   -- Distinct hue families for diagnostics & comment tags
-  error = p.red[500], -- Red (H=34°, L=0.676, CR=4.77) — FIXME / errors
-  warning = p.orange[500], -- Orange (H=52°, L=0.721, CR=5.78) — WARN / HACK diagnostics
-  info = p.blue[400], -- Blue (H=258°, L=0.699, CR=5.60) — TODO / info
+  error = p.red[500], -- Red (H=32°, L=0.674, CR=4.75) — FIXME / errors
+  warning = p.orange[500], -- Orange (H=55°, L=0.699, CR=5.35) — WARN / HACK diagnostics
+  info = p.blue[400], -- Blue (H=258°, L=0.717, CR=6.00) — TODO / info
   hint = p.green[400], -- Green (H=121°, L=0.818, CR=8.87) — NOTE / hints
   todo = p.blue[400], -- Blue (matches info / TODO)
 

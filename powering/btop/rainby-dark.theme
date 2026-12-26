@@ -10,13 +10,13 @@ theme[main_fg]="#F6F6F6"
 theme[title]="#F6F6F6"
 
 # Highlight color for keyboard shortcuts
-theme[hi_fg]="#5F9EFB"
+theme[hi_fg]="#66A4FF"
 
 # Background color of selected item in processes box
 theme[selected_bg]="#454545"
 
 # Foreground color of selected item in processes box
-theme[selected_fg]="#A2C9FE"
+theme[selected_fg]="#96C1FF"
 
 # Color of inactive/disabled text
 theme[inactive_fg]="#888888"
@@ -28,58 +28,58 @@ theme[graph_text]="#B0B0B0"
 theme[meter_bg]="#454545"
 
 # Misc colors for processes box including mini cpu graphs, details memory graph and details status text
-theme[proc_misc]="#837FFA"
+theme[proc_misc]="#908DFF"
 
 # CPU, Memory, Network, Proc box outline colors
-theme[cpu_box]="#5F9EFB"
+theme[cpu_box]="#66A4FF"
 theme[mem_box]="#B6D167"
-theme[net_box]="#45B6CB"
-theme[proc_box]="#837FFA"
+theme[net_box]="#3FC4DC"
+theme[proc_box]="#908DFF"
 
 # Box divider line and small boxes line color
 theme[div_line]="#4F4F4F"
 
 # Temperature graph color (Green -> Yellow -> Red)
 theme[temp_start]="#B6D167"
-theme[temp_mid]="#F9DB16"
+theme[temp_mid]="#F2D84D"
 theme[temp_end]="#FD876C"
 
 # CPU graph colors (Cyan -> Blue -> Violet)
-theme[cpu_start]="#45B6CB"
-theme[cpu_mid]="#5F9EFB"
-theme[cpu_end]="#837FFA"
+theme[cpu_start]="#3FC4DC"
+theme[cpu_mid]="#66A4FF"
+theme[cpu_end]="#908DFF"
 
 # Mem/Disk free meter (Green)
-theme[free_start]="#6E8B25"
-theme[free_mid]="#8DAF33"
+theme[free_start]="#688A2A"
+theme[free_mid]="#8EB03B"
 theme[free_end]="#B6D167"
 
 # Mem/Disk cached meter (Cyan)
-theme[cached_start]="#2A9AB0"
-theme[cached_mid]="#45B6CB"
-theme[cached_end]="#81D3E0"
+theme[cached_start]="#1AA0BB"
+theme[cached_mid]="#3FC4DC"
+theme[cached_end]="#74D7E6"
 
 # Mem/Disk available meter (Orange -> Yellow)
 theme[available_start]="#FB9B3C"
-theme[available_mid]="#F9DB16"
-theme[available_end]="#FDEC47"
+theme[available_mid]="#F2D84D"
+theme[available_end]="#F4E47A"
 
 # Mem/Disk used meter (Orange -> Red)
 theme[used_start]="#FB9B3C"
 theme[used_mid]="#FD876C"
-theme[used_end]="#FFB4A3"
+theme[used_end]="#FEAB94"
 
 # Download graph colors (Cyan -> Blue -> Violet)
-theme[download_start]="#45B6CB"
-theme[download_mid]="#5F9EFB"
-theme[download_end]="#837FFA"
+theme[download_start]="#3FC4DC"
+theme[download_mid]="#66A4FF"
+theme[download_end]="#908DFF"
 
 # Upload graph colors (Green -> Yellow -> Orange)
 theme[upload_start]="#B6D167"
-theme[upload_mid]="#F9DB16"
+theme[upload_mid]="#F2D84D"
 theme[upload_end]="#FB9B3C"
 
 # Process box color gradient for threads, mem and cpu usage (Cyan -> Blue -> Red)
-theme[process_start]="#45B6CB"
-theme[process_mid]="#5F9EFB"
+theme[process_start]="#3FC4DC"
+theme[process_mid]="#66A4FF"
 theme[process_end]="#FD876C"

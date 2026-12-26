@@ -10,21 +10,21 @@
     fg-muted:      #5D5D5D;
 
     /* Primary = Cyan (200 fill + 950 ink, 800 accent) */
-    accent:        #B4E6ED;
-    accent-alt:    #265464;
-    accent-fg:     #122E3A;
+    accent:        #A3E6ED;
+    accent-alt:    #175165;
+    accent-fg:     #102C38;
 
-    red:           #E24420;
-    orange:        #EA630C;
-    yellow:        #CA9704;
-    green:         #6E8B25;
-    cyan:          #257D95;
-    blue:          #2358ED;
-    violet:        #6043E8;
+    red:           #D84534;
+    orange:        #D16100;
+    yellow:        #B48B1E;
+    green:         #688A2A;
+    cyan:          #167B94;
+    blue:          #2F65E8;
+    violet:        #6E56DE;
 
     /* Error = Red (200/950), Secondary/Active = Green (200/950) */
-    urgent:        #FFD2C8;
-    urgent-fg:     #471408;
-    active:        #DDEBAB;
-    active-fg:     #1E280B;
+    urgent:        #FEC8B7;
+    urgent-fg:     #4D1717;
+    active:        #DBE8AB;
+    active-fg:     #1F2D12;
 }

@@ -1,26 +1,26 @@
 /* Rainby Dark for GTK3 (adw-gtk3-dark) & GTK4 (libadwaita) — @ermnvldmr/ui tokens */
 
 /* Primary accent = Cyan (cyan-800 fill / cyan-50 ink / cyan-300 text) */
-@define-color accent_color #81D3E0;
-@define-color accent_bg_color #265464;
-@define-color accent_fg_color #EFFBFC;
+@define-color accent_color #74D7E6;
+@define-color accent_bg_color #175165;
+@define-color accent_fg_color #EFFBFB;
 
 /* Semantic states: Red (error/destructive), Green (success), Orange (warning) */
 @define-color destructive_color #FD876C;
-@define-color destructive_bg_color #9D3017;
-@define-color destructive_fg_color #FEF4F2;
+@define-color destructive_bg_color #952625;
+@define-color destructive_fg_color #FFF5F1;
 
 @define-color success_color #B6D167;
-@define-color success_bg_color #44551F;
+@define-color success_bg_color #3B551C;
 @define-color success_fg_color #F8FAEB;
 
 @define-color warning_color #FB9B3C;
-@define-color warning_bg_color #9A3B12;
-@define-color warning_fg_color #FFF8ED;
+@define-color warning_bg_color #91390B;
+@define-color warning_fg_color #FFF8EC;
 
 @define-color error_color #FD876C;
-@define-color error_bg_color #9D3017;
-@define-color error_fg_color #FEF4F2;
+@define-color error_bg_color #952625;
+@define-color error_fg_color #FFF5F1;
 
 /* Surfaces: neutral-975 (#141414) canvas, neutral-950 (#262626) containers, neutral-50 (#F6F6F6) ink */
 @define-color window_bg_color #141414;

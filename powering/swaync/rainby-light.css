@@ -1,19 +1,19 @@
 /* Rainby Light palette for SwayNC */
-@define-color red-blur #FFD2C8;
-@define-color orange-blur #FEDBAA;
-@define-color yellow-blur #FEF9A3;
-@define-color green-blur #DDEBAB;
-@define-color cyan-blur #B4E6ED;
-@define-color blue-blur #BFD8FE;
-@define-color violet-blur #BDC2FF;
+@define-color red-blur #FEC8B7;
+@define-color orange-blur #FED29E;
+@define-color yellow-blur #F6EEA4;
+@define-color green-blur #DBE8AB;
+@define-color cyan-blur #A3E6ED;
+@define-color blue-blur #B7D7FF;
+@define-color violet-blur #C0C7FF;
 
-@define-color red-focus #471408;
-@define-color orange-focus #431707;
-@define-color yellow-focus #422406;
-@define-color green-focus #1E280B;
-@define-color cyan-focus #122E3A;
-@define-color blue-focus #172254;
-@define-color violet-focus #231A4C;
+@define-color red-focus #4D1717;
+@define-color orange-focus #4B1F0F;
+@define-color yellow-focus #3B250E;
+@define-color green-focus #1F2D12;
+@define-color cyan-focus #102C38;
+@define-color blue-focus #172458;
+@define-color violet-focus #2C1D4D;
 
 @define-color base #F6F6F6;
 @define-color surface0 #E7E7E7;
@@ -23,33 +23,33 @@
 @define-color subtext #5D5D5D;
 @define-color muted #737373;
 
-@define-color red #E24420;
-@define-color orange #EA630C;
-@define-color yellow #CA9704;
-@define-color green #6E8B25;
-@define-color cyan #257D95;
-@define-color blue #2358ED;
-@define-color violet #6043E8;
+@define-color red #D84534;
+@define-color orange #D16100;
+@define-color yellow #B48B1E;
+@define-color green #688A2A;
+@define-color cyan #167B94;
+@define-color blue #2F65E8;
+@define-color violet #6E56DE;
 
 @define-color cc-bg alpha(#FAFAFA, 0.96);
 @define-color rb-container #F6F6F6;
 @define-color rb-outline alpha(#737373, 0.32);
 
-@define-color rb-primary #B4E6ED;
-@define-color rb-primary-accent #265464;
-@define-color rb-primary-text #122E3A;
+@define-color rb-primary #A3E6ED;
+@define-color rb-primary-accent #175165;
+@define-color rb-primary-text #102C38;
 
-@define-color rb-secondary #DDEBAB;
-@define-color rb-secondary-accent #44551F;
-@define-color rb-secondary-text #1E280B;
+@define-color rb-secondary #DBE8AB;
+@define-color rb-secondary-accent #3B551C;
+@define-color rb-secondary-text #1F2D12;
 
-@define-color rb-tertiary #BDC2FF;
-@define-color rb-tertiary-accent #442EA5;
-@define-color rb-tertiary-text #231A4C;
+@define-color rb-tertiary #C0C7FF;
+@define-color rb-tertiary-accent #4E319A;
+@define-color rb-tertiary-text #2C1D4D;
 
-@define-color rb-error #FFD2C8;
-@define-color rb-error-accent #9D3017;
-@define-color rb-error-text #471408;
+@define-color rb-error #FEC8B7;
+@define-color rb-error-accent #952625;
+@define-color rb-error-text #4D1717;
 
 @define-color rb-muted #B0B0B0;
 @define-color rb-muted-text #5D5D5D;
@@ -59,6 +59,6 @@
 @define-color noti-border #D1D1D1;
 @define-color widget-bg #F6F6F6;
 
-@define-color urgent #E24420;
-@define-color accent #257D95;
+@define-color urgent #D84534;
+@define-color accent #167B94;
 @define-color accent-fg #F6F6F6;

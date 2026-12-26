@@ -3,115 +3,115 @@ themes {
     text_unselected {
       base "#f6f6f6"
       background "#262626"
-      emphasis_0 "#fdec47"
-      emphasis_1 "#81d3e0"
-      emphasis_2 "#c4dc7a"
-      emphasis_3 "#a3a8fe"
+      emphasis_0 "#f4e47a"
+      emphasis_1 "#74d7e6"
+      emphasis_2 "#c9de88"
+      emphasis_3 "#a6acff"
     }
     text_selected {
       base "#f6f6f6"
       background "#4f4f4f"
-      emphasis_0 "#fdec47"
-      emphasis_1 "#81d3e0"
-      emphasis_2 "#c4dc7a"
-      emphasis_3 "#a3a8fe"
+      emphasis_0 "#f4e47a"
+      emphasis_1 "#74d7e6"
+      emphasis_2 "#c9de88"
+      emphasis_3 "#a6acff"
     }
     ribbon_selected {
       base "#454545"
-      background "#c4dc7a"
-      emphasis_0 "#ffb4a3"
-      emphasis_1 "#fdec47"
-      emphasis_2 "#a3a8fe"
-      emphasis_3 "#a2c9fe"
+      background "#c9de88"
+      emphasis_0 "#feab94"
+      emphasis_1 "#f4e47a"
+      emphasis_2 "#a6acff"
+      emphasis_3 "#96c1ff"
     }
     ribbon_unselected {
       base "#454545"
       background "#f6f6f6"
-      emphasis_0 "#ffb4a3"
+      emphasis_0 "#feab94"
       emphasis_1 "#f6f6f6"
-      emphasis_2 "#a2c9fe"
-      emphasis_3 "#a3a8fe"
+      emphasis_2 "#96c1ff"
+      emphasis_3 "#a6acff"
     }
     table_title {
-      base "#c4dc7a"
+      base "#c9de88"
       background 0
-      emphasis_0 "#fdec47"
-      emphasis_1 "#81d3e0"
-      emphasis_2 "#c4dc7a"
-      emphasis_3 "#a3a8fe"
+      emphasis_0 "#f4e47a"
+      emphasis_1 "#74d7e6"
+      emphasis_2 "#c9de88"
+      emphasis_3 "#a6acff"
     }
     table_cell_selected {
       base "#f6f6f6"
       background "#4f4f4f"
-      emphasis_0 "#fdec47"
-      emphasis_1 "#81d3e0"
-      emphasis_2 "#c4dc7a"
-      emphasis_3 "#a3a8fe"
+      emphasis_0 "#f4e47a"
+      emphasis_1 "#74d7e6"
+      emphasis_2 "#c9de88"
+      emphasis_3 "#a6acff"
     }
     table_cell_unselected {
       base "#f6f6f6"
       background "#454545"
-      emphasis_0 "#fdec47"
-      emphasis_1 "#81d3e0"
-      emphasis_2 "#c4dc7a"
-      emphasis_3 "#a3a8fe"
+      emphasis_0 "#f4e47a"
+      emphasis_1 "#74d7e6"
+      emphasis_2 "#c9de88"
+      emphasis_3 "#a6acff"
     }
     list_selected {
       base "#f6f6f6"
       background "#4f4f4f"
-      emphasis_0 "#fdec47"
-      emphasis_1 "#81d3e0"
-      emphasis_2 "#c4dc7a"
-      emphasis_3 "#a3a8fe"
+      emphasis_0 "#f4e47a"
+      emphasis_1 "#74d7e6"
+      emphasis_2 "#c9de88"
+      emphasis_3 "#a6acff"
     }
     list_unselected {
       base "#f6f6f6"
       background "#454545"
-      emphasis_0 "#fdec47"
-      emphasis_1 "#81d3e0"
-      emphasis_2 "#c4dc7a"
-      emphasis_3 "#a3a8fe"
+      emphasis_0 "#f4e47a"
+      emphasis_1 "#74d7e6"
+      emphasis_2 "#c9de88"
+      emphasis_3 "#a6acff"
     }
     frame_selected {
-      base "#c4dc7a"
+      base "#c9de88"
       background 0
-      emphasis_0 "#fdec47"
-      emphasis_1 "#81d3e0"
-      emphasis_2 "#a3a8fe"
+      emphasis_0 "#f4e47a"
+      emphasis_1 "#74d7e6"
+      emphasis_2 "#a6acff"
       emphasis_3 0
     }
     frame_highlight {
-      base "#fdec47"
+      base "#f4e47a"
       background 0
-      emphasis_0 "#a3a8fe"
-      emphasis_1 "#fdec47"
-      emphasis_2 "#fdec47"
-      emphasis_3 "#fdec47"
+      emphasis_0 "#a6acff"
+      emphasis_1 "#f4e47a"
+      emphasis_2 "#f4e47a"
+      emphasis_3 "#f4e47a"
     }
     exit_code_success {
-      base "#c4dc7a"
+      base "#c9de88"
       background 0
-      emphasis_0 "#81d3e0"
+      emphasis_0 "#74d7e6"
       emphasis_1 "#454545"
-      emphasis_2 "#a3a8fe"
-      emphasis_3 "#a2c9fe"
+      emphasis_2 "#a6acff"
+      emphasis_3 "#96c1ff"
     }
     exit_code_error {
-      base "#ffb4a3"
+      base "#feab94"
       background 0
-      emphasis_0 "#fcd88b"
+      emphasis_0 "#fed29e"
       emphasis_1 0
       emphasis_2 0
       emphasis_3 0
     }
     multiplayer_user_colors {
-      player_1 "#a3a8fe"
-      player_2 "#a2c9fe"
+      player_1 "#a6acff"
+      player_2 "#96c1ff"
       player_3 0
-      player_4 "#fcd88b"
-      player_5 "#81d3e0"
+      player_4 "#fed29e"
+      player_5 "#74d7e6"
       player_6 0
-      player_7 "#ffb4a3"
+      player_7 "#feab94"
       player_8 0
       player_9 0
       player_10 0

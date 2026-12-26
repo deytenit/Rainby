@@ -17,13 +17,13 @@
     --rainby-subtext: #5D5D5D;
     --rainby-text: #262626;
 
-    --rainby-red: #E24420;
-    --rainby-orange: #EA630C;
-    --rainby-yellow: #CA9704;
-    --rainby-green: #6E8B25;
-    --rainby-cyan: #257D95;
-    --rainby-blue: #2358ED;
-    --rainby-violet: #6043E8;
+    --rainby-red: #D84534;
+    --rainby-orange: #D16100;
+    --rainby-yellow: #B48B1E;
+    --rainby-green: #688A2A;
+    --rainby-cyan: #167B94;
+    --rainby-blue: #2F65E8;
+    --rainby-violet: #6E56DE;
 
     /* Discord Surface Hierarchy */
     --bg-base-primary: #F6F6F6;
@@ -40,7 +40,7 @@
     --background-surface-high: #E7E7E7;
     --background-surface-higher: #D1D1D1;
     --background-surface-highest: #B0B0B0;
-    --background-accent: #2358ED;
+    --background-accent: #2F65E8;
     --bg-overlay-app-frame: #E7E7E7;
     --chat-background-default: #F6F6F6;
     --channeltextarea-background: #E7E7E7;
@@ -78,23 +78,23 @@
     --channel-icon: #737373;
 
     /* Spectral Brand & Semantic Accents */
-    --brand-360: #3A79F7;
-    --brand-400: #2358ED;
-    --brand-500: #2358ED;
-    --brand-560: #1C44D9;
-    --brand-600: #1D38B0;
-    --bg-brand: #2358ED;
-    --text-brand: #2358ED;
-    --text-link: #2358ED;
-    --text-positive: #546B20;
-    --text-warning: #C24A0C;
-    --text-danger: #BE3617;
-    --status-positive: #6E8B25;
-    --status-warning: #CA9704;
-    --status-danger: #E24420;
-    --info-positive-foreground: #546B20;
-    --info-warning-foreground: #C24A0C;
-    --info-danger-foreground: #BE3617;
-    --mention-foreground: #172254;
-    --mention-background: #BFD8FE;
+    --brand-360: #4485F8;
+    --brand-400: #2F65E8;
+    --brand-500: #2F65E8;
+    --brand-560: #284DCD;
+    --brand-600: #233EAC;
+    --bg-brand: #2F65E8;
+    --text-brand: #2F65E8;
+    --text-link: #2F65E8;
+    --text-positive: #4E6C24;
+    --text-warning: #B34B00;
+    --text-danger: #B8322A;
+    --status-positive: #688A2A;
+    --status-warning: #B48B1E;
+    --status-danger: #D84534;
+    --info-positive-foreground: #4E6C24;
+    --info-warning-foreground: #B34B00;
+    --info-danger-foreground: #B8322A;
+    --mention-foreground: #172458;
+    --mention-background: #B7D7FF;
 }
