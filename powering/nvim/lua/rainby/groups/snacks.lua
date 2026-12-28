@@ -8,6 +8,10 @@ local M = {}
 
 M.url = "https://github.com/folke/snacks.nvim"
 
+M.styles = {
+  news = { border = true },
+}
+
 ---@type rainby.HighlightsFn
 function M.get(c, opts)
   -- stylua: ignore
